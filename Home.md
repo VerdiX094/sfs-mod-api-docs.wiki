@@ -12,7 +12,7 @@
 * [E] - Enum
 * [P] - Property
 * [F] - Field
-* [M] - Method (if accompanied with a number like 2[M], the number indicates the amount of method overloads)
+* [M] - Method
 
 # Setting up the project
 
