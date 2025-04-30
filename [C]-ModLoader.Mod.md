@@ -66,7 +66,48 @@ A longer (2-4 lines) description of what the mod does. Displayed in the mods men
 * Modifiers: `public virtual`
 * Type: `System.String (string)`
 * Accessors: `get`
+* Default value: `null`
 
 Optional.
 
 Should return an URL to the mod icon's image file. Displayed in the mods menu if provided and not null/an empty string.
+
+# [P] Mod.Dependencies
+
+* Modifiers: `public virtual`
+* Type: `System.Dictionary<string, string>`
+* Accessors: `get`
+* Default value: `null`
+
+Optional.
+
+For each dependency:
+* Key: Dependency's ModNameID.
+* Value: Minimum version of the dependency.
+
+# [P] Mod.LoadKeybindings
+
+* Modifiers: `public virtual`
+* Type: `System.Action`
+* Accessors: `get`
+* Default value: `null`
+
+Invoked just before Mod.Load(), intended for initializing mod keybindings and adding them to the keybindings manager.
+
+# [M] Mod.Early_Load
+
+* Modifiers: `public virtual`
+* Type: `void`
+* Arguments: Nothing
+
+By default an empty method.
+Called when the mod is loaded (equivalent of MonoBehaviour's Awake(), except it runs only once). It's recommended to put all Harmony-related code there.
+
+# [M] Mod.Load
+
+* Modifiers: `public virtual`
+* Type: `void`
+* Arguments: Nothing
+
+By default an empty method.
+Called later in the mod loading process (equivalent of MonoBehaviour's Start()). It's recommended to put the main mod code there.
