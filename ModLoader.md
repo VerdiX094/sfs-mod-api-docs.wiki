@@ -5,7 +5,7 @@
 
 The base class for mods' entrypoints.
 
-## [P] ModLoader.Mod.ModFolder
+## [P] Mod.ModFolder
 
 * Modifiers: `public`
 * Type: `System.String (string)`
@@ -13,7 +13,7 @@ The base class for mods' entrypoints.
 
 Returns the path to the mod DLL's folder.
 
-## [P] ModLoader.Mod.ModNameID
+## [P] Mod.ModNameID
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -21,7 +21,7 @@ Returns the path to the mod DLL's folder.
 
 The mod's internal ID. Not shown to the end user, but used for mod configs. Should be unique.
 
-## [P] ModLoader.Mod.DisplayName
+## [P] Mod.DisplayName
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -29,7 +29,7 @@ The mod's internal ID. Not shown to the end user, but used for mod configs. Shou
 
 The mod's name displayed in the mods menu.
 
-## [P] ModLoader.Mod.Author
+## [P] Mod.Author
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -37,7 +37,7 @@ The mod's name displayed in the mods menu.
 
 Mod author's name displayed in the mods menu.
 
-## [P] ModLoader.Mod.MinimumGameVersionNecessary
+## [P] Mod.MinimumGameVersionNecessary
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -47,7 +47,7 @@ Should be formatted like `"1.5.10.2"`.
 
 Checked by the game on mod load. If the game's version is lower than this property, it won't load the mod.
 
-## [P] ModLoader.Mod.ModVersion
+## [P] Mod.ModVersion
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -55,7 +55,7 @@ Checked by the game on mod load. If the game's version is lower than this proper
 
 The displayed mod version. Not used for anything except mods menu.
 
-## [P] ModLoader.Mod.Description
+## [P] Mod.Description
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -63,7 +63,7 @@ The displayed mod version. Not used for anything except mods menu.
 
 A longer (2-4 lines) description of what the mod does. Displayed in the mods menu.
 
-## [P] ModLoader.Mod.IconLink
+## [P] Mod.IconLink
 
 * Modifiers: `public virtual`
 * Type: `System.String (string)`
