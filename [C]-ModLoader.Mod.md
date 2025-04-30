@@ -92,7 +92,9 @@ For each dependency:
 * Accessors: `get`
 * Default value: `null`
 
-Invoked just before Mod.Load(), intended for initializing mod keybindings and adding them to the keybindings manager.
+Invoked just before Mod.Load(), intended for calling the mod's implementation of [`ModLoader.ModKeybindings`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.ModKeybindings)'s [`SetupKeybindings<T>`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.ModKeybindings#m-modkeybindingssetupkeybindings).
+
+Note: Exceptions from this property are handled in the same try-catch block as [`Mod.Load()`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.Mod#m-modload), so an unhandled error here will stop `Mod.Load()` from executing.
 
 # [M] Mod.Early_Load
 
@@ -101,7 +103,7 @@ Invoked just before Mod.Load(), intended for initializing mod keybindings and ad
 * Arguments: Nothing
 
 By default an empty method.
-Called when the mod is loaded (equivalent of MonoBehaviour's Awake(), except it runs only once). It's recommended to put all Harmony-related code there.
+Called when the mod is loaded (equivalent of MonoBehaviour's `Awake()`, except it runs only once). It's recommended to put all Harmony-related code there.
 
 # [M] Mod.Load
 
@@ -110,4 +112,4 @@ Called when the mod is loaded (equivalent of MonoBehaviour's Awake(), except it 
 * Arguments: Nothing
 
 By default an empty method.
-Called later in the mod loading process (equivalent of MonoBehaviour's Start()). It's recommended to put the main mod code there.
+Called later in the mod loading process (equivalent of MonoBehaviour's `Start()`). It's recommended to put the main mod code there.
