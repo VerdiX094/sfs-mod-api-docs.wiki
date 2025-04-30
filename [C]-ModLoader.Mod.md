@@ -27,7 +27,7 @@ The mod's internal ID. Not shown to the end user, but used for mod configs. Shou
 
 The mod's name displayed in the mods menu.
 
-## [P] Mod.Author
+# [P] Mod.Author
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
