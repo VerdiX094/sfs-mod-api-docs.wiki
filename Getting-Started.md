@@ -5,6 +5,15 @@
 - **You need to have Visual Studio 2022 with the .NET packages installed.**
 - **.NET supports using either C#, Visual Basic or F#, but the code examples will be written fully in C#, since that's the most common language.**
 
+# Dictionary
+
+* [C] - Class
+* [S] - Struct
+* [E] - Enum
+* [P] - Property
+* [F] - Field
+* [M] - Method
+
 # Setting up the project
 
 With Visual Studio 2022 opened, click Create New Project, then as the project type select `Class Library (.NET Framework)` (yes, the framework part is important). Then, pick your project's name and click Create. The graphic below should help if you got lost at some point.
