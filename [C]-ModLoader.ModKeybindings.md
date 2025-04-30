@@ -15,3 +15,27 @@ Tries to read the file `keybindings.txt` and resolve it into an instance of `T`.
 Then, calls the method `ModLoader.ModKeybindings
 
 Should be called from `ModLoader.Mod.LoadKeybindings`.
+
+
+# [M] ModKeybindings.SetupKeybindings<T>
+
+## (SFS.Input.KeybindingsPC.Key[], SFS.Input.KeybindingsPC.Key[], string)
+
+* Modifiers: `public`
+* Type: `void`
+* Arguments:
+  - `SFS.Input.KeybindingsPC.Key[] keys` - the current assigned keys.
+  - `SFS.Input.KeybindingsPC.Key[] defaultKeys` - the default keys to be assigned.
+  - `string displayName` - the label for this keybind to use in the UI.
+
+Registers the key in `SFS.Input.KeybindingsPC` and creates an UI element for it.
+
+## (SFS.Input.KeybindingsPC.Key, SFS.Input.KeybindingsPC.Key, string)
+* Modifiers: `public`
+* Type: `void`
+* Arguments:
+  - `SFS.Input.KeybindingsPC.Key key` - the current assigned key.
+  - `SFS.Input.KeybindingsPC.Key defaultKey` - the default key to be assigned.
+  - `string displayName` - The label for this keybind to use in the UI.
+
+A wrapper for the overload above - creates a 1-element list for each Key argument and passes it into that overload.
