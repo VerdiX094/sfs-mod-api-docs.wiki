@@ -1,5 +1,3 @@
-# [C] ModLoader.Mod
-
 * Modifiers: `public abstract`
 * Inherits/Implements: Nothing
 
