@@ -80,7 +80,7 @@ namespace YourModName
         public static Harmony patcher;
 
         // This will run regardless of if your mod is enabled in the mods menu or not,
-        // and does not provide any execution priority advantage over Early_Load (unless running your code a few IL instructions earlier matters to you).
+        // and does not provide any execution priority advantage over Early_Load (unless running your code a few IL instructions earlier/omitting mod settings check matters to you).
         // Use wisely.
         public Main()
         {
@@ -90,7 +90,7 @@ namespace YourModName
         // This is an equivalent to Unity's Awake() (except it runs only once). It's heavily recommended to apply your Harmony patches (if you have any) here.
         public override void Early_Load()
         {
-            patcher = new Harmony("com.verdix.example");
+            patcher = new Harmony("moe.verdix.example");
             patcher.PatchAll();
         }
 
