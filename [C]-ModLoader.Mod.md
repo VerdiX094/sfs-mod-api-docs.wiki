@@ -3,7 +3,7 @@
 
 The base class for mods' entrypoints.
 
-# [P] Mod.ModFolder
+# [P] ModFolder
 
 * Modifiers: `public`
 * Type: `System.String (string)`
@@ -11,7 +11,7 @@ The base class for mods' entrypoints.
 
 Returns the path to the mod DLL's folder.
 
-# [P] Mod.ModNameID
+# [P] ModNameID
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -19,7 +19,7 @@ Returns the path to the mod DLL's folder.
 
 The mod's internal ID. Not shown to the end user, but used for mod configs. Should be unique.
 
-# [P] Mod.DisplayName
+# [P] DisplayName
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -27,7 +27,7 @@ The mod's internal ID. Not shown to the end user, but used for mod configs. Shou
 
 The mod's name displayed in the mods menu.
 
-# [P] Mod.Author
+# [P] Author
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -35,7 +35,7 @@ The mod's name displayed in the mods menu.
 
 Mod author's name displayed in the mods menu.
 
-# [P] Mod.MinimumGameVersionNecessary
+# [P] MinimumGameVersionNecessary
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
