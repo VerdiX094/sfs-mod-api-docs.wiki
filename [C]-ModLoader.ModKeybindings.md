@@ -3,7 +3,7 @@
 
 The base class for each mod's keybindings. Not required per se for the mod keybindings to work, but heavily recommended.
 
-# [M] ModKeybindings.SetupKeybindings\<T\>
+# [M] SetupKeybindings\<T\>
 
 * Modifiers: `protected static`
 * Type: `T`
@@ -17,7 +17,7 @@ Then, calls the method `ModLoader.ModKeybindings
 Should be called from `ModLoader.Mod.LoadKeybindings`.
 
 
-# [M] ModKeybindings.CreateUI_Keybinding
+# [M] CreateUI_Keybinding
 
 ## (SFS.Input.KeybindingsPC.Key[], SFS.Input.KeybindingsPC.Key[], string)
 
