@@ -24,17 +24,18 @@ Should be called from `ModLoader.Mod.LoadKeybindings`.
 * Modifiers: `public`
 * Type: `void`
 * Arguments:
-  - `SFS.Input.KeybindingsPC.Key[] keys` - the current assigned keys.
-  - `SFS.Input.KeybindingsPC.Key[] defaultKeys` - the default keys to be assigned.
-  - `string displayName` - the label for this keybind to use in the UI.
+  - `SFS.Input.KeybindingsPC.Key[] keys` - the current assigned keys. These objects' values will be directly changed by the keybinds manager if the player decides to rebind.
+  - `SFS.Input.KeybindingsPC.Key[] defaultKeys` - the default keys to be assigned for each key provided in the previous argument.
+  - `string displayName` - the label for these keybinds to use in the UI.
 
-Registers the key in `SFS.Input.KeybindingsPC` and creates an UI element for it.
+Registers the keys in `SFS.Input.KeybindingsPC` and creates an UI element for them.
 
 ## (SFS.Input.KeybindingsPC.Key, SFS.Input.KeybindingsPC.Key, string)
 * Modifiers: `public`
 * Type: `void`
 * Arguments:
-  - `SFS.Input.KeybindingsPC.Key key` - the current assigned key.
+  - `SFS.Input.KeybindingsPC.Key key` - the current assigned key. 
+  This object's values will be directly changed by the keybinds manager if the player decides to rebind.
   - `SFS.Input.KeybindingsPC.Key defaultKey` - the default key to be assigned.
   - `string displayName` - The label for this keybind to use in the UI.
 
