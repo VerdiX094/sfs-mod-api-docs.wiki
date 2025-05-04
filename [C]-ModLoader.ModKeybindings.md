@@ -17,7 +17,7 @@ Then, calls the method `ModLoader.ModKeybindings
 Should be called from `ModLoader.Mod.LoadKeybindings`.
 
 
-# [M] ModKeybindings.SetupKeybindings<T>
+# [M] ModKeybindings.CreateUI_Keybinding
 
 ## (SFS.Input.KeybindingsPC.Key[], SFS.Input.KeybindingsPC.Key[], string)
 
