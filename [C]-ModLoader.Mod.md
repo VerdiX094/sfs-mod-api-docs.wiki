@@ -45,7 +45,7 @@ Should be formatted like `"1.5.10.2"`.
 
 Checked by the game on mod load. If the game's version is lower than this property, it won't load the mod.
 
-# [P] Mod.ModVersion
+# [P] ModVersion
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -53,7 +53,7 @@ Checked by the game on mod load. If the game's version is lower than this proper
 
 The displayed mod version. Not used for anything except mods menu.
 
-# [P] Mod.Description
+# [P] Description
 
 * Modifiers: `public abstract`
 * Type: `System.String (string)`
@@ -61,7 +61,7 @@ The displayed mod version. Not used for anything except mods menu.
 
 A longer (2-4 lines) description of what the mod does. Displayed in the mods menu.
 
-# [P] Mod.IconLink
+# [P] IconLink
 
 * Modifiers: `public virtual`
 * Type: `System.String (string)`
@@ -72,7 +72,7 @@ Optional.
 
 Should return an URL to the mod icon's image file. Displayed in the mods menu if provided and not null/an empty string.
 
-# [P] Mod.Dependencies
+# [P] Dependencies
 
 * Modifiers: `public virtual`
 * Type: `System.Dictionary<string, string>`
@@ -85,7 +85,7 @@ For each dependency:
 * Key: Dependency's ModNameID.
 * Value: Minimum version of the dependency.
 
-# [P] Mod.LoadKeybindings
+# [P] LoadKeybindings
 
 * Modifiers: `public virtual`
 * Type: `System.Action`
@@ -96,7 +96,7 @@ Invoked just before Mod.Load(), intended for calling the mod's implementation of
 
 Note: Exceptions from this property are handled in the same try-catch block as [`Mod.Load()`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.Mod#m-modload), so an unhandled error here will stop `Mod.Load()` from executing.
 
-# [M] Mod.Early_Load
+# [M] Early_Load
 
 * Modifiers: `public virtual`
 * Type: `void`
@@ -105,7 +105,7 @@ Note: Exceptions from this property are handled in the same try-catch block as [
 By default an empty method.
 Called when the mod is loaded (equivalent of MonoBehaviour's `Awake()`, except it runs only once). It's recommended to put all Harmony-related code there.
 
-# [M] Mod.Load
+# [M] Load
 
 * Modifiers: `public virtual`
 * Type: `void`
