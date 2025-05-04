@@ -3,7 +3,7 @@
 
 The base class for each mod's keybindings. Not required per se for the mod keybindings to work, but heavily recommended.
 
-# [M] ModKeybindings.SetupKeybindings<T>
+# [M] ModKeybindings.SetupKeybindings\<T\>
 
 * Modifiers: `protected static`
 * Type: `T`
