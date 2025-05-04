@@ -92,7 +92,7 @@ For each dependency:
 * Accessors: `get`
 * Default value: `null`
 
-Invoked just before Mod.Load(), intended for calling the mod's implementation of [`ModLoader.ModKeybindings`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.ModKeybindings)'s [`SetupKeybindings<T>`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.ModKeybindings#m-modkeybindingssetupkeybindings).
+Invoked just before Mod.Load(), intended for calling the mod's implementation of [`ModLoader.ModKeybindings`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.ModKeybindings)'s [`SetupKeybindings<T>`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.ModKeybindings#m-setupkeybindings).
 
 Note: Exceptions from this property are handled in the same try-catch block as [`Mod.Load()`](https://github.com/VerdiX094/sfs-mod-api-docs/wiki/%5BC%5D-ModLoader.Mod#m-load), so an unhandled error here will stop `Mod.Load()` from executing.
 
