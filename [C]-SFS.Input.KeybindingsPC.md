@@ -20,4 +20,5 @@ Creates a new key with a given KeyCode that additionally requires the Left Contr
  * Type: `SFS.Input.KeybindingsPC.Key`
  * Arguments:
    - `UnityEngine.KeyCode key` - the key code to convert.
+
 Converts an Unity KeyCode into a Key instance (with left ctrl check disabled)
