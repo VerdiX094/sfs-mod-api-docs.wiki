@@ -22,3 +22,24 @@ Creates a new key with a given KeyCode that additionally requires the Left Contr
    - `UnityEngine.KeyCode key` - the key code to convert.
 
 Converts an Unity KeyCode into a Key instance (with left ctrl check disabled)
+
+## [M] IsKeyDown
+ * Modifiers: `public`
+ * Type: `bool`
+ * Arguments: None
+
+Returns true if both key conditions (keycode + ctrl requirement) have just been met.
+
+## [M] IsKeyUp
+ * Modifiers: `public`
+ * Type: `bool`
+ * Arguments: None
+
+Returns true if both key conditions (keycode + ctrl requirement) just stopped being met.
+
+## [M] IsKeyStay
+ * Modifiers: `public`
+ * Type: `bool`
+ * Arguments: None
+
+Returns true if both key conditions (keycode + ctrl requirement) are met.
