@@ -64,7 +64,7 @@ namespace YourModName
         // The game will check for this at startup and not load the mod if the game's version is lower than this.
         public override string MinimumGameVersionNecessary => "1.5.10.2";
 
-        // This is purely for the mods menu as well.
+        // This will be displayed in the mods menu, but also checked by mods that might depend on your mod to see if it's up-to-date.
         public override string ModVersion => "1.0";
 
         // The more in-detail description of the mod
@@ -76,6 +76,8 @@ namespace YourModName
 
         // Link to the image file of your mod's icon (like https://yourimghosting.com/fhawogfhwoe.png)
         public override string IconLink => "";
+
+        public override Dictionary<string, string> Dependencies => new() { { "UITools", "1.0" } }; // Here you should list your dependencies and their minimum versions for your mod.
 
         public static Harmony patcher;
 
@@ -90,7 +92,7 @@ namespace YourModName
         // This is an equivalent to Unity's Awake() (except it runs only once). It's heavily recommended to apply your Harmony patches (if you have any) here.
         public override void Early_Load()
         {
-            patcher = new Harmony("moe.verdix.example");
+            patcher = new Harmony("moe.verdix.example"); // The patcher's ID should be unique, formatted in a way similar to this.
             patcher.PatchAll();
         }
 
