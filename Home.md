@@ -110,3 +110,55 @@ namespace YourModName
 }
 ```
 
+# Basic Harmony patching
+
+Harmony is a library that allows you to change the game's behavior without directly interacting with its files or causing conflicts with other mods.
+Harmony, when you run `Harmony.PatchAll()` will by default scan your mod for patches and automatically apply them.
+
+[Here are the official docs for Harmony.](https://harmony.pardeike.net/)
+
+## Barebones Harmony patch template
+
+```cs
+using HarmonyLib;
+using UnityEngine;
+
+namespace YourModName
+{
+    [HarmonyPatch(typeof(PatchedClass))]
+    public static class MyPatch
+    {
+        [HarmonyPatch("MethodName")]
+        [HarmonyPrefix] // Prefix will execute **before** the original method.
+        public static bool YourPrefix (
+            ref Method_Return_Type __result, 
+            PatchedClass __instance,
+            ref AnyTypeHere __state, // Use this if you want to pass some variable to Postfix
+            (put the original method's arguments here))
+        {
+            __result = Traverse.Create(__instance).Field<Method_Return_Type>("Field_Name").Value; // this allows for accessing private variables
+            __state = (your variable);
+
+            return false; // "false" here means that the original code will not execute.
+
+            // NOTE: Using prefixes to completely overwrite a method is generally a bad idea if you're only changing a few values in it.
+            // For that, Transpiler patches are a much better choice (even if they require you to interact with the low-level IL code). 
+            // Refer to the official Harmony docs for more information on those.
+        }
+        
+        [HarmonyPatch("MethodName")]
+        [HarmonyPostfix] // Prefix will execute **after** the original method.
+        public static void YourPostfix (
+            Method_Return_Type __result, // the value that your patch (or the original method) returned.
+            PatchedClass __instance,
+            ref AnyTypeHere __state, // Use this if Prefix used it.
+            (put the original method's arguments here))
+        {
+            Debug.Log(__state);
+        }
+    }
+}
+```
+
+
+
