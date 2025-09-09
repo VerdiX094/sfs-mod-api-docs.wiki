@@ -1,5 +1,6 @@
 * Modifiers: `public`
 * Implements/inherits: Nothing
+
 A subscribable event, where the subscribing Actions can, but don't have to, include its generic parameter.
 
 # [P] CallCount
@@ -13,6 +14,7 @@ Stores the amount of Actions that will be invoked along with this OptionalDelega
 * Modifiers: `public`
 * Type: `System.Boolean (bool)`
 * Accessors: `get`
+
 Checks if the OptionalDelegate doesn't have any subscribing Actions.
 
 # [M] operator +
@@ -23,6 +25,7 @@ Checks if the OptionalDelegate doesn't have any subscribing Actions.
 * Arguments:
   - `OptionalDelegate<T>` a
   - `Action` b
+
 Combines the two and returns the combined OptionalDelegate.
 
 ## OptionalDelegate\<T\>, System.Action\<T\>
@@ -31,6 +34,7 @@ Combines the two and returns the combined OptionalDelegate.
 * Arguments:
   - `OptionalDelegate<T>` a
   - `Action<T>` b
+
 Combines the two and returns the combined OptionalDelegate.
 
 # [M] operator -
@@ -41,6 +45,7 @@ Combines the two and returns the combined OptionalDelegate.
 * Arguments:
   - `OptionalDelegate<T>` a
   - `Action` b
+
 Removes `b` from `a` and returns the result OptionalDelegate.
 
 ## OptionalDelegate\<T\>, System.Action\<T\>
@@ -49,15 +54,15 @@ Removes `b` from `a` and returns the result OptionalDelegate.
 * Arguments:
   - `OptionalDelegate<T>` a
   - `Action<T>` b
+
 Removes `b` from `a` and returns the result OptionalDelegate.
 
 # [M] Invoke
-
-## T
 * Modifiers: `public`
 * Type: `void`
 * Arguments:
   - `T` data
+
 Invokes all Actions, and where applicable, passes the parameter `data`
 
 # [M] Clear
