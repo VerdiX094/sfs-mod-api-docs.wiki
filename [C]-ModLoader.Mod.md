@@ -9,7 +9,7 @@ The base class for mods' entrypoints.
 * Type: `System.String (string)`
 * Accessors: `get, set`
 
-Returns the path to the mod DLL's folder.
+Returns the path to the mod DLL's folder. Assigned by the loader.
 
 # [P] ModNameID
 
