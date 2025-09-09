@@ -19,7 +19,7 @@ Should be called from `ModLoader.Mod.LoadKeybindings`.
 
 # [M] CreateUI_Keybinding
 
-## (SFS.Input.KeybindingsPC.Key[], SFS.Input.KeybindingsPC.Key[], string)
+## SFS.Input.KeybindingsPC.Key[], SFS.Input.KeybindingsPC.Key[], string
 
 * Modifiers: `public`
 * Type: `void`
@@ -30,7 +30,7 @@ Should be called from `ModLoader.Mod.LoadKeybindings`.
 
 Registers the keys in `SFS.Input.KeybindingsPC` and creates an UI element for them.
 
-## (SFS.Input.KeybindingsPC.Key, SFS.Input.KeybindingsPC.Key, string)
+## SFS.Input.KeybindingsPC.Key, SFS.Input.KeybindingsPC.Key, string
 * Modifiers: `public`
 * Type: `void`
 * Arguments:
